@@ -1,5 +1,7 @@
 # 📊 Telecom Customer Churn Analysis Dashboard (Power BI)
 
+Dashboard link: https://app.powerbi.com/view?r=eyJrIjoiOTAzYTY4NzMtN2NmNS00ZjhlLWExMDEtNzRmZTI4ODU3Y2NmIiwidCI6IjMyMzdmYTdlLTNkODctNGQwZS1hMDkzLWQ0NmFiYWQzNTllMiIsImMiOjF9&pageName=29b79b75191c06a50e71
+
 ## 📌 Project Overview
 
 This project focuses on analyzing customer churn behavior in a telecom company using an interactive Power BI dashboard. The objective is to identify key factors that influence customer churn and provide actionable insights to improve customer retention.
