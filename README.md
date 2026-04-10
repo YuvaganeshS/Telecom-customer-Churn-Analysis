@@ -1,6 +1,6 @@
 # 📊 Telecom Customer Churn Analysis Dashboard (Power BI)
 
-Dashboard link: https://app.powerbi.com/view?r=eyJrIjoiOTAzYTY4NzMtN2NmNS00ZjhlLWExMDEtNzRmZTI4ODU3Y2NmIiwidCI6IjMyMzdmYTdlLTNkODctNGQwZS1hMDkzLWQ0NmFiYWQzNTllMiIsImMiOjF9&pageName=29b79b75191c06a50e71
+Dashboard link: https://app.fabric.microsoft.com/view?r=eyJrIjoiZGM3Njg1ODktZWNkNy00NzdjLThiZjAtNzBkZWI2ZTZhZWE2IiwidCI6IjMyMzdmYTdlLTNkODctNGQwZS1hMDkzLWQ0NmFiYWQzNTllMiIsImMiOjF9
 
 ## 📌 Project Overview
 
